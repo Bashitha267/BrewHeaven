@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none"
+    stroke="#6F4E37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cup body with smooth curves -->
+    <path d="M20 28 
+           Q18 44 32 44 
+           Q46 44 44 28 
+           Z" fill="#C69C6D"
+        stroke="#6F4E37" />
+
+    <!-- Cup rim (ellipse) -->
+    <ellipse cx="32" cy="26" rx="16" ry="6" fill="#D9B382" stroke="#6F4E37" />
+
+    <!-- Handle with curve -->
+    <path d="M44 30 
+           Q52 30 52 38 
+           Q52 44 44 44" stroke="#6F4E37" fill="none" />
+
+    <!-- Steam curls -->
+    <path d="M24 16c2-6 6-6 4 0" stroke="#A67B5B" />
+    <path d="M32 14c2-6 6-6 4 0" stroke="#A67B5B" />
+</svg>
